@@ -1,0 +1,5 @@
+Scenario,Distance_km,Stops,Dep_Hour,Predicted_min,Predicted_Time,Avg_Speed_kmph
+Short Regional,120,5,09:00,158.3,2h 38m,45.5
+Overnight Express,650,18,21:00,755.3,12h 35m,51.6
+Long-Haul Trunk,1500,28,17:00,1704.1,28h 24m,52.8
+Superfast Corridor,2200,22,16:00,2355.9,39h 16m,56.0

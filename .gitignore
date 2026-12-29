@@ -1,0 +1,9 @@
+models/*.joblib
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.env
+.venv/
+venv/
+~$*.docx

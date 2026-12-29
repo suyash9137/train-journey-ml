@@ -1,0 +1,16 @@
+Check,Count
+Exact duplicate rows,0
+"Duplicate (Train_No, SN) pairs",0
+Blank/empty cells,0
+Missing/NaN cells (default pandas reader),0
+Rows with station code literally 'NAN' (Nanogaon Roa),6
+Negative distance values,0
+Decreasing distance within a train,0
+Consecutive stops with same distance,302
+Non-origin rows with Distance == 0,12
+Invalid Arrival_time format,0
+Invalid Departure_Time format,0
+Origin rows (SN=1) with Arrival_time == 00:00:00,1951
+Final stop rows with Departure_Time == 00:00:00,1955
+Trains not starting at SN=1,1
+Trains with fewer than 2 stops,0

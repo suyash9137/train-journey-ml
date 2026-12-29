@@ -1,0 +1,4 @@
+Model,Num_Features,Features_Used,MAE_min,RMSE_min,MAE_hrs,RMSE_hrs,R2_Score
+Basic Linear Reg (1 feature),1,total_distance_km,63.65,109.63,1.06,1.83,0.9728
+Multi-Feature Linear Reg (4 features),4,"total_distance_km, num_stops, avg_stop_gap_km, dep_hour",56.16,86.43,0.94,1.44,0.9831
+Random Forest (4 features),4,"total_distance_km, num_stops, avg_stop_gap_km, dep_hour",31.28,62.36,0.52,1.04,0.9912

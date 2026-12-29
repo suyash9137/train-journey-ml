@@ -1,0 +1,21 @@
+{
+  "best_model_name": "Random Forest (4 features)",
+  "feature_columns": [
+    "total_distance_km",
+    "num_stops",
+    "avg_stop_gap_km",
+    "dep_hour"
+  ],
+  "metrics": {
+    "Model": "Random Forest (4 features)",
+    "Num_Features": 4,
+    "Features_Used": "total_distance_km, num_stops, avg_stop_gap_km, dep_hour",
+    "MAE_min": 31.28,
+    "RMSE_min": 62.36,
+    "MAE_hrs": 0.52,
+    "RMSE_hrs": 1.04,
+    "R2_Score": 0.9912
+  },
+  "n_train": 8865,
+  "n_test": 2217
+}

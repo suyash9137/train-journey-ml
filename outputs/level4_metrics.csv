@@ -1,0 +1,2 @@
+Model,Train_Rows,Test_Rows,MAE_min,RMSE_min,MAE_hrs,RMSE_hrs,R2_Score
+Linear Regression (4 route features),8865,2217,56.16,86.43,0.94,1.44,0.9831
